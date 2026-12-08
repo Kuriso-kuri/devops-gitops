@@ -25,7 +25,7 @@ spec:
               exec nginx -g 'daemon off;'
           env:
             - name: APP_VERSION
-              value: "1.0.0"
+              value: "1.1.0"
           ports:
             - containerPort: 80
           readinessProbe:
