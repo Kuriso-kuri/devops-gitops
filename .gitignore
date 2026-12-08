@@ -1,0 +1,8 @@
+.kube/
+kubeconfig*
+*.key
+*.pem
+*.pfx
+.env
+*.tar
+argocd-install*.yaml
